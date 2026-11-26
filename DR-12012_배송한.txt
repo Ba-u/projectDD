@@ -1,0 +1,6 @@
+1️⃣ 처음에는 원격 브랜치 연결(Upstream)이 안 되어 있었음
+터미널에 이런 메시지가 보여: fatal: The current branch main has no upstream branch.
+
+
+
+
